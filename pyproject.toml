@@ -3,6 +3,6 @@ name = "MCP-Dev"
 version = "0.1.0"
 requires-python = ">= 3.13.8"
 dependencies = [
-    "fastmcp[apps]",
-    "prefab-ui==0.15.0"
+    "fastmcp[apps]>=3.2.0",
+    "prefab-ui==0.15.0",
 ]
